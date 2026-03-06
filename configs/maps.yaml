@@ -1,0 +1,26 @@
+map_path: './maps/'
+maps_train: [
+  # 15 generated maps
+  "new_york", "london", "tokyo", "sao_paulo", "abu_dhabi",
+  "paris", "los_angeles", "shanghai", "sydney", "berlin",
+  "singapore", "mexico_city", "rome", "cape_town", "beijing"
+]
+maps_test: [
+  # 1 real maps
+  "munich",
+  # 5 generated maps
+  "toronto", "madrid", "seoul", "buenos_aires", "istanbul",
+]
+maps_fine_tune: [
+  # 3 generated maps
+  "munich",
+  #  "toronto"
+  #  "madrid"
+]
+eval_on_train: true  # evaluate on all maps (train + test)
+map_ext: '.png'
+wpt_delim: ';'
+wpt_rowskip: 3
+wpt_xind: 1
+wpt_yind: 2
+wpt_vind: 5

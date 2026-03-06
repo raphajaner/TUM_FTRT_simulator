@@ -1,0 +1,6 @@
+image: mapistanbul.pgm
+resolution: 0.008015928105851371
+origin: [-14.151447236868478,-8.133694904638718,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

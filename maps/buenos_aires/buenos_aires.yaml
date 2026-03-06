@@ -1,0 +1,6 @@
+image: mapbuenos_aires.pgm
+resolution: 0.007063501454764926
+origin: [-12.030064494722351,-6.534780072256974,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

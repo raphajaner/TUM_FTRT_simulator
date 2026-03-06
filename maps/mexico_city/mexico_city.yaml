@@ -1,0 +1,6 @@
+image: mapmexico_city.pgm
+resolution: 0.007192219664987047
+origin: [-11.082741180736173,-6.579969729151514,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

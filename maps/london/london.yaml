@@ -1,0 +1,6 @@
+image: maplondon.pgm
+resolution: 0.008755580036510459
+origin: [-14.763540479743396,-9.940031125287806,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

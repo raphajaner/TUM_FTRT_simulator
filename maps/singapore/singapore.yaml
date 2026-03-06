@@ -1,0 +1,6 @@
+image: mapsingapore.pgm
+resolution: 0.008065201810987056
+origin: [-13.899851613820228,-7.9476024765018645,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

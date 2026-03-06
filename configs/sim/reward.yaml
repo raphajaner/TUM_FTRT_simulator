@@ -1,0 +1,14 @@
+reward:
+  step: 0.0
+  collision: -5.0
+  long_vel: 0.0
+  lat_vel: -0.0
+  lat_acc: -0.0
+  action_change: -0.0
+  steering_change: -0.001
+  yaw_change: -0.0
+  overtaking: 2.0
+  safe_distance_to_obstacles: -0.0
+  progress: 0.1
+  traveled_distance: 0.0
+  low_speed_penalty: -0.0

@@ -1,0 +1,6 @@
+image: mapsao_paulo.pgm
+resolution: 0.007872844511216368
+origin: [-9.777799515866722,-8.55102300528554,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

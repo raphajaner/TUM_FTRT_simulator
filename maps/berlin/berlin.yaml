@@ -1,0 +1,6 @@
+image: mapberlin.pgm
+resolution: 0.009927215736091134
+origin: [-13.429572523508144,-8.320065218093072,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

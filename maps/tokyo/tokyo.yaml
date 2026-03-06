@@ -1,0 +1,6 @@
+image: maptokyo.pgm
+resolution: 0.00817545577502017
+origin: [-14.31923658444472,-7.141236889776177,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

@@ -1,0 +1,6 @@
+image: mapbeijing.pgm
+resolution: 0.007556151299919858
+origin: [-9.809144040256289,-7.6666536217366,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

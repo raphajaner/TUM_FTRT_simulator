@@ -1,0 +1,42 @@
+vehicle_params:
+  C_Sf: 4.0
+  C_Sr: 4.0
+  lf: 0.165 # distance from CG to front axle in m (approx. measured)
+  lr: 0.165 # distance from CG to rear axle in m (approx. measured)
+  h: 0.02 # height of the center of mass in m (not used)
+  m: 3.3 # mass in kg (measured)
+  I: 0.0627 # yaw moment of inertia in kg.m^2 (guesstimated)
+  s_min: -0.45 # steering angle limits in rad (approx. measured)
+  s_max: 0.45 # steering angle limits in rad (approx. measured)
+  sv_min: -3.2 # steering velocity limits in rad/s (guesstimated)
+  sv_max: 3.2 # steering velocity limits in rad/s (guesstimated)
+  v_switch: 6.5 # speed at car looses traction in m/s, reduces possible longitudinal acceleration (guesstimated)
+  a_max: 4.9 # acceleration limits in m/s^2 (guesstimated), real grip limit: ~4.9 m/s^2 (mu=0.5) minus delay: ~0.5s ramp-up
+  d_max: -3.7 # deceleration limits in m/s^2 (guesstimated), effective average: ~3.5 m/s^2 (including ramp-up delay)
+  v_min: 0.0 # speed limits in m/s
+  v_max: 8.0 # speed limits in m/s (measured)
+  width: 0.27 # vehicle width in m (measured)
+  length: 0.51 # vehicle length in m (measured)
+  safety_margin: 0.0 # safety margin for collision checking in m
+  lidar:
+    fov_deg: 270 # LIDAR field of view in degrees
+    points: 1081 # Number of LIDAR points
+    max_range: 10.0 # Maximum LIDAR range in meters
+  mu: 0.5  # friction coefficient (linoleum floor, scales lateral forces)
+  pacejka:
+    # Front axle
+    B_f: 5.5   # Rate at which force builds for small slip angles. In the linear region, cornering stiffness
+    C_f: 1.5    # Overall curvature of the peak. Controls how “pointy” vs. “flat-topped” the force curve is.
+    D_f: 1.0   # Maximum force scaling. D multiplies the sinusoid’s amplitude, so it sets the tire’s peak lateral force (normalized by vertical load).
+    E_f: 0.1  # Blend between the linear and saturation regions. E=0 gives a sharp “knee” at the peak; values near 1.0 yield a smoother S-shaped roll-off.
+    # Rear axle
+    B_r: 6.5    # slightly higher stiffness → understeer
+    C_r: 1.5
+    D_r: 1.0    # even higher peak → rear holds on longer
+    E_r: 0.1
+  physical_limits:
+    acc_y: 20.0       # m/s^2 (≈2g)
+    slip_angle: 0.35  # rad (≈29°)
+    yaw_rate: 6.0     # rad/s (≈340°/s)
+
+

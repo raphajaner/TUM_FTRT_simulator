@@ -1,0 +1,6 @@
+image: mapmadrid.pgm
+resolution: 0.007374723159474038
+origin: [-9.168770717217336,-7.959318432175711,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

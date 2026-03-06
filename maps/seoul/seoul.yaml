@@ -1,0 +1,6 @@
+image: mapseoul.pgm
+resolution: 0.009092919659620757
+origin: [-10.447009192199353,-8.435908941381301,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

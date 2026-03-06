@@ -1,0 +1,8 @@
+# Standard Config
+defaults:
+  - maps@maps
+  - sim: sim
+  - _self_
+
+render: true  # whether to render the environment during training
+seed: 1

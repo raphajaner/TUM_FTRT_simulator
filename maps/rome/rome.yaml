@@ -1,0 +1,6 @@
+image: maprome.pgm
+resolution: 0.007960519087076356
+origin: [-8.501625977380172,-7.744478984974888,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

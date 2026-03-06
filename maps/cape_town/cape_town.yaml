@@ -1,0 +1,6 @@
+image: mapcape_town.pgm
+resolution: 0.009176715037399839
+origin: [-14.664907257438115,-8.398160708050868,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

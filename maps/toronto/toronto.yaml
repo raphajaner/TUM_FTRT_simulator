@@ -1,0 +1,6 @@
+image: maptoronto.pgm
+resolution: 0.008180238291880743
+origin: [-7.680607586980076,-7.6314498029157125,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

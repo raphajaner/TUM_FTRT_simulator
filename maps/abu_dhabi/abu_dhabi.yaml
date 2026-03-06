@@ -1,0 +1,6 @@
+image: mapabu_dhabi.pgm
+resolution: 0.007250394302084489
+origin: [-12.82404637530175,-6.782229037168544,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

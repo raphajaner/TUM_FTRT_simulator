@@ -1,0 +1,6 @@
+image: maplos_angeles.pgm
+resolution: 0.008550630173097304
+origin: [-14.208863623455292,-7.040399793919194,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

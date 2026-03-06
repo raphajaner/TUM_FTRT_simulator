@@ -1,0 +1,6 @@
+image: mapnew_york.pgm
+resolution: 0.008099522277119605
+origin: [-9.514127678281007,-7.60773302675651,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

@@ -1,0 +1,6 @@
+image: mapshanghai.pgm
+resolution: 0.007782234467785322
+origin: [-13.834239708887452,-4.9178619738228795,0.000000]
+negate: 0
+occupied_thresh: 0.45
+free_thresh: 0.196

@@ -1,0 +1,33 @@
+defaults:
+  - vehicle_params
+  - reward
+render_mode: human  # [ human, human_fast, None ]
+
+# Simulation parameters
+controller_dt: 0.025  # Time step for the vehicle controller, 40 Hz
+dt: 0.0125  # Simulation time step, 80 Hz
+n_agents: 1  # Number of agents in the environment: single-agent setting
+n_laps: 5  # Number of laps to complete in the environment
+
+# Sensor noise
+add_noise_lidar: true  # Multiplicative + additive Gaussian noise to LIDAR scans
+add_noise_yaw_rate: true  # Additive Gaussian noise to yaw rate
+add_noise_vel_x: true  # Additive Gaussian noise to longitudinal velocity
+
+# Domain randomization
+domain_randomize_actions: false  # Apply noise to the actions
+domain_randomize_mu: false  # Randomize friction coefficient
+domain_randomize_dt: false  # Randomize simulation time step
+
+# Starting pose settings
+start_pose_mode: random # [ first, sequential, random ]
+start_positions:
+  n_clusters: 10
+  line_type: center  # [race, center]
+  dynamic_reset: false
+  n_split: 1
+
+# Other settings
+allow_soft_collision: false  # True: soft collision, False: hard collision
+flip_driving_direction: 0.0  # True: flip the driving direction, False: keep the same driving direction
+
